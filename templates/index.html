@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LokSahayAI — AI-Powered Government Services</title>
+  <meta name="description" content="Adaptive AI-powered government service portal that understands every citizen of India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,600&display=swap" /></noscript>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>" />
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════════════════
+     NAVBAR
+     ════════════════════════════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <a class="nav-logo" href="/">
+    <span>🏛️</span>
+    <span class="gradient-text">LokSahayAI</span>
+    <span class="logo-badge">BETA</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/" class="active">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#demo">Application</a></li>
+    <li><a href="/dashboard">Dashboard</a></li>
+    <li><a href="#demo" class="nav-cta">Start Application</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="/">Home</a>
+  <a href="#services">Services</a>
+  <a href="#how">How It Works</a>
+  <a href="#demo">Application</a>
+  <a href="/dashboard">Dashboard</a>
+  <a href="#demo" class="nav-cta" style="text-align:center;margin-top:8px;">Start Application</a>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     HERO
+     ════════════════════════════════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Live · AI-Powered · Adaptive Interface
+      </div>
+      <h1>
+        AI That Understands<br/>
+        <span class="highlight">Every Citizen</span>
+      </h1>
+      <p>
+        LokSahayAI adapts to your needs in real-time. Whether you're tech-savvy or not,
+        our intelligent assistant monitors your experience and activates guided help
+        exactly when you need it — in your language, at your pace.
+      </p>
+
+      <div class="live-ticker">
+        <div class="ticker-item">
+          <span class="ticker-dot"></span>
+          <span>Active users</span>
+          <span class="ticker-val" id="tickerUsers">2,841</span>
+        </div>
+        <div class="ticker-item">
+          <span>Forms today</span>
+          <span class="ticker-val" id="tickerForms">1,458</span>
+        </div>
+        <div class="ticker-item">
+          <span>Assist triggers</span>
+          <span class="ticker-val" id="tickerAssist">612</span>
+        </div>
+      </div>
+
+      <div class="hero-btns" style="margin-top:32px;">
+        <a href="#demo" class="btn-primary">🚀 Start Application</a>
+        <a href="/dashboard" class="btn-outline">📊 View Dashboard</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-stats-grid">
+        <div class="stat-card">
+          <span class="stat-icon">🌐</span>
+          <div class="stat-value">22+</div>
+          <div class="stat-label">Languages Supported</div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🤖</span>
+          <div class="stat-value">1.8K</div>
+          <div class="stat-label">Citizens Assisted Today</div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">⚡</span>
+          <div class="stat-value">78%</div>
+          <div class="stat-label">Form Completion Rate</div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">♿</span>
+          <div class="stat-value">100%</div>
+          <div class="stat-label">Accessibility Score</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     TRUST STRIP
+     ════════════════════════════════════════════════════════════ -->
+<div class="trust-strip">
+  <div class="trust-inner">
+    <span class="trust-label">Trusted By</span>
+    <div class="trust-badges">
+      <div class="trust-badge">🇮🇳 Ministry of Electronics &amp; IT</div>
+      <div class="trust-badge">🏛️ DigiLocker Integrated</div>
+      <div class="trust-badge">🔒 ISO 27001 Compliant</div>
+      <div class="trust-badge">♿ WCAG 2.1 AA</div>
+      <div class="trust-badge">🛡️ Data Localisation Act</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     FEATURES
+     ════════════════════════════════════════════════════════════ -->
+<section class="features" id="services">
+  <div class="section-label">Core Features</div>
+  <h2 class="section-title">Built For <span class="gradient-text">Every Indian</span></h2>
+  <p class="section-sub">
+    Powered by adaptive AI that learns from your interaction patterns and instantly
+    adjusts the interface for maximum ease and accessibility.
+  </p>
+  <div class="features-grid">
+    <div class="feat-card reveal">
+      <div class="feat-icon">🧠</div>
+      <h3>Behaviour Intelligence</h3>
+      <p>Tracks typing speed, idle time, and navigation patterns to detect when you need help — before you even ask.</p>
+    </div>
+    <div class="feat-card reveal">
+      <div class="feat-icon">🧙</div>
+      <h3>Step-by-Step Wizard</h3>
+      <p>Difficult forms automatically convert to an easy guided wizard with one question at a time.</p>
+    </div>
+    <div class="feat-card reveal">
+      <div class="feat-icon">📄</div>
+      <h3>Smart OCR Autofill</h3>
+      <p>Upload your Aadhaar or PAN card — our AI extracts and auto-fills your name, DOB, and address instantly.</p>
+    </div>
+    <div class="feat-card reveal">
+      <div class="feat-icon">🎙️</div>
+      <h3>Voice Input</h3>
+      <p>Speak instead of type. Voice recognition works in English and regional Indian languages.</p>
+    </div>
+    <div class="feat-card reveal">
+      <div class="feat-icon">🌐</div>
+      <h3>Language Adaptation</h3>
+      <p>Automatically detects Hindi and regional language input and offers to switch the entire interface.</p>
+    </div>
+    <div class="feat-card reveal">
+      <div class="feat-icon">💬</div>
+      <h3>Sahay AI Chatbot</h3>
+      <p>Your personal AI assistant is always available to explain fields, answer questions, and guide submission.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     HOW IT WORKS
+     ════════════════════════════════════════════════════════════ -->
+<section class="how-section" id="how">
+  <div class="how-inner">
+    <div class="section-label">Process</div>
+    <h2 class="section-title">How <span class="gradient-text">LokSahayAI</span> Works</h2>
+    <p class="section-sub">
+      From first click to successful submission — our AI watches, learns, and helps at every step.
+    </p>
+    <div class="how-steps">
+      <div class="how-step reveal">
+        <div class="how-step-num">1</div>
+        <h4>You Begin the Form</h4>
+        <p>Start filling the government application. Our AI silently observes your typing speed, pauses, and navigation.</p>
+      </div>
+      <div class="how-step reveal">
+        <div class="how-step-num">2</div>
+        <h4>AI Scores Difficulty</h4>
+        <p>A real-time Difficulty Meter tracks idle time, misclicks, and WPM. When the score crosses 55%, help activates.</p>
+      </div>
+      <div class="how-step reveal">
+        <div class="how-step-num">3</div>
+        <h4>Sahay Assist Activates</h4>
+        <p>The form converts to a step-by-step wizard. The AI chatbot opens. Voice guidance begins. Nothing is lost.</p>
+      </div>
+      <div class="how-step reveal">
+        <div class="how-step-num">4</div>
+        <h4>Submit with Confidence</h4>
+        <p>Review your details, submit, and receive an instant application ID. SMS confirmation follows automatically.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     APPLICATION DEMO SECTION
+     ════════════════════════════════════════════════════════════ -->
+<section class="demo-section" id="demo">
+  <div style="max-width:1200px;margin:0 auto;margin-bottom:48px;">
+    <div class="section-label">Live Demo</div>
+    <h2 class="section-title">Government Application <span class="gradient-text">Form</span></h2>
+    <p class="section-sub">
+      Fill the form below. Our AI is watching your behaviour — if you struggle,
+      Sahay Assist Mode activates automatically.
+      <strong style="color:var(--accent);"> Try idle waiting or wrong-clicking to trigger it!</strong>
+    </p>
+  </div>
+
+  <div class="demo-inner">
+
+    <!-- ── FORM PANEL ──────────────────────────────────────────── -->
+    <div class="form-panel">
+      <div class="form-header">
+        <div class="form-title">📋 Citizen Service Application</div>
+        <div class="form-step-indicator">
+          <div class="step-dot active" id="dot1"></div>
+          <div class="step-dot" id="dot2"></div>
+          <div class="step-dot" id="dot3"></div>
+          <div class="step-dot" id="dot4"></div>
+        </div>
+      </div>
+
+      <!-- Wizard progress bar (hidden until assist mode) -->
+      <div class="progress-bar-track" id="progressTrack" style="display:none;">
+        <div class="progress-bar-fill" id="progressFill"></div>
+      </div>
+
+      <!-- Difficulty Meter -->
+      <div class="difficulty-meter">
+        <div class="meter-header">
+          <span class="meter-label"><span>📊</span> Difficulty Meter</span>
+          <span class="meter-value" id="meterValue">0%</span>
+        </div>
+        <div class="meter-track">
+          <div class="meter-fill" id="meterFill"></div>
+        </div>
+        <div class="meter-tags">
+          <span class="meter-tag" id="tagWPM">WPM: 0</span>
+          <span class="meter-tag" id="tagIdle">Idle: 0s</span>
+          <span class="meter-tag" id="tagClicks">Misclicks: 0</span>
+          <span class="meter-tag" style="color:var(--warning);">Threshold: 55%</span>
+        </div>
+      </div>
+
+      <!-- Assist Mode Banner -->
+      <div class="assist-banner" id="assistBanner">
+        <span class="assist-banner-icon">🤖</span>
+        <div class="assist-banner-text">
+          <strong>Sahay Assist Mode Activated!</strong>
+          <span>Switching to guided step-by-step mode for easier completion.</span>
+        </div>
+        <button class="assist-banner-btn" onclick="triggerAssistDemo()" type="button">Re-trigger</button>
+      </div>
+
+      <!-- Voice Guide -->
+      <div class="voice-guide" id="voiceGuide">
+        <div class="voice-waves">
+          <div class="wave-bar"></div><div class="wave-bar"></div>
+          <div class="wave-bar"></div><div class="wave-bar"></div>
+          <div class="wave-bar"></div>
+        </div>
+        <span id="voiceText">🔊 Fill in your full name as it appears on your ID card.</span>
+      </div>
+
+      <!-- FORM CONTENT -->
+      <div id="formContent">
+
+        <!-- Regular form -->
+        <div id="regularForm">
+          <div class="form-group">
+            <label class="form-label" for="fieldName">Full Name</label>
+            <div class="input-wrap">
+              <input class="form-input" type="text" id="fieldName"
+                placeholder="As per Aadhaar / PAN card"
+                autocomplete="name" data-validate="name" />
+              <button class="mic-btn" type="button" data-field="fieldName" title="Voice input">🎙️</button>
+            </div>
+            <span class="field-error" id="errFieldName">Please enter your full name (min 3 characters)</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fieldDob">Date of Birth</label>
+            <div class="input-wrap">
+              <input class="form-input" type="date" id="fieldDob" data-validate="dob" />
+              <button class="mic-btn" type="button" data-field="fieldDob" title="Voice input">🎙️</button>
+            </div>
+            <span class="field-error" id="errFieldDob">Please enter a valid date of birth</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fieldAddress">Residential Address</label>
+            <div class="input-wrap">
+              <input class="form-input" type="text" id="fieldAddress"
+                placeholder="House/Flat No., Street, City, State, PIN"
+                autocomplete="street-address" data-validate="address" />
+              <button class="mic-btn" type="button" data-field="fieldAddress" title="Voice input">🎙️</button>
+            </div>
+            <span class="field-error" id="errFieldAddress">Please enter your complete address (min 10 characters)</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fieldMobile">Mobile Number</label>
+            <div class="input-wrap">
+              <input class="form-input" type="tel" id="fieldMobile"
+                placeholder="10-digit mobile number" maxlength="10"
+                autocomplete="tel" data-validate="mobile"
+                inputmode="numeric" pattern="[0-9]*" />
+              <button class="mic-btn" type="button" data-field="fieldMobile" title="Voice input">🎙️</button>
+            </div>
+            <span class="field-error" id="errFieldMobile">Please enter a valid 10-digit mobile number starting with 6-9</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Upload Document <span style="color:var(--text-dim);font-weight:400;">(Aadhaar / PAN / Passport)</span></label>
+            <div class="upload-zone" id="uploadZone" role="button" tabindex="0"
+              onkeydown="if(event.key==='Enter'||event.key===' ')document.getElementById('docFile').click()">
+              <div class="upload-icon">📄</div>
+              <div class="upload-text">
+                <strong>Click to upload</strong> or drag &amp; drop<br/>
+                <small style="color:var(--text-dim)">PDF, JPG, PNG — AI will auto-fill your details</small>
+              </div>
+              <input type="file" class="upload-hidden" id="docFile" accept="image/*,.pdf" />
+            </div>
+            <div class="ocr-loading" id="ocrLoading">
+              <div class="spin"></div> Scanning document with AI…
+            </div>
+          </div>
+
+          <div class="form-submit">
+            <button class="btn-submit" type="button" id="mainSubmit">✅ Submit Application</button>
+          </div>
+
+          <div style="text-align:center;margin-top:16px;">
+            <button onclick="triggerAssistDemo()" type="button"
+              style="background:none;border:1px dashed var(--border);color:var(--text-muted);padding:8px 20px;border-radius:10px;font-size:0.8rem;cursor:pointer;transition:all 0.3s;"
+              onmouseover="this.style.borderColor='var(--primary)';this.style.color='var(--primary)'"
+              onmouseout="this.style.borderColor='var(--border)';this.style.color='var(--text-muted)'">
+              🤖 Demo: Trigger Assist Mode
+            </button>
+          </div>
+        </div>
+
+        <!-- ── WIZARD MODE ─────────────────────────────────────── -->
+        <div id="wizardSteps" style="display:none;">
+
+          <div class="wizard-step current" id="step1">
+            <div class="step-header">
+              <div class="step-num">1</div>
+              <div class="step-info"><h4>Personal Information</h4><p>Let's start with your basic details</p></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="wFieldName">Full Name</label>
+              <div class="input-wrap">
+                <input class="form-input" type="text" id="wFieldName"
+                  placeholder="As per Aadhaar / PAN card" data-validate="name" />
+                <button class="mic-btn" type="button" data-field="wFieldName">🎙️</button>
+              </div>
+              <span class="field-error" id="errWFieldName">Please enter your full name</span>
+            </div>
+            <div class="wizard-nav">
+              <button class="btn-next" type="button">Next → Date of Birth</button>
+            </div>
+          </div>
+
+          <div class="wizard-step" id="step2">
+            <div class="step-header">
+              <div class="step-num">2</div>
+              <div class="step-info"><h4>Date of Birth &amp; Address</h4><p>Where are you from?</p></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="wFieldDob">Date of Birth</label>
+              <input class="form-input" type="date" id="wFieldDob" data-validate="dob" />
+              <span class="field-error" id="errWFieldDob">Please enter a valid date</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="wFieldAddress">Residential Address</label>
+              <div class="input-wrap">
+                <input class="form-input" type="text" id="wFieldAddress"
+                  placeholder="House No., Street, City, State, PIN" data-validate="address" />
+                <button class="mic-btn" type="button" data-field="wFieldAddress">🎙️</button>
+              </div>
+              <span class="field-error" id="errWFieldAddress">Please enter your full address</span>
+            </div>
+            <div class="wizard-nav">
+              <button class="btn-back-step" type="button">← Back</button>
+              <button class="btn-next" type="button">Next → Contact</button>
+            </div>
+          </div>
+
+          <div class="wizard-step" id="step3">
+            <div class="step-header">
+              <div class="step-num">3</div>
+              <div class="step-info"><h4>Contact &amp; Document</h4><p>Almost done — upload your ID</p></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="wFieldMobile">Mobile Number</label>
+              <div class="input-wrap">
+                <input class="form-input" type="tel" id="wFieldMobile"
+                  placeholder="10-digit number" maxlength="10"
+                  data-validate="mobile" inputmode="numeric" />
+                <button class="mic-btn" type="button" data-field="wFieldMobile">🎙️</button>
+              </div>
+              <span class="field-error" id="errWFieldMobile">Please enter a valid 10-digit number</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Upload Document <span style="color:var(--text-dim);font-weight:400;">(optional in demo)</span></label>
+              <div class="upload-zone" id="uploadZone2" role="button" tabindex="0"
+                onclick="document.getElementById('docFile2').click()"
+                onkeydown="if(event.key==='Enter')this.click()">
+                <div class="upload-icon">📄</div>
+                <div class="upload-text"><strong>Click to upload</strong> — AI auto-fills your details</div>
+                <input type="file" id="docFile2" style="display:none" accept="image/*,.pdf" />
+              </div>
+            </div>
+            <div class="wizard-nav">
+              <button class="btn-back-step" type="button">← Back</button>
+              <button class="btn-next" type="button">Review &amp; Submit →</button>
+            </div>
+          </div>
+
+          <div class="wizard-step" id="step4">
+            <div class="step-header">
+              <div class="step-num">4</div>
+              <div class="step-info"><h4>Review &amp; Submit</h4><p>Please confirm your details</p></div>
+            </div>
+            <div style="background:var(--bg3);border-radius:var(--radius);padding:20px;margin-bottom:20px;">
+              <div style="display:grid;gap:14px;">
+                <div><span style="display:block;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.8px;color:var(--text-muted);font-weight:700;margin-bottom:3px;">Full Name</span>
+                  <span id="reviewName" style="color:var(--accent);font-size:0.95rem;">—</span></div>
+                <div><span style="display:block;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.8px;color:var(--text-muted);font-weight:700;margin-bottom:3px;">Date of Birth</span>
+                  <span id="reviewDob" style="color:var(--accent);font-size:0.95rem;">—</span></div>
+                <div><span style="display:block;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.8px;color:var(--text-muted);font-weight:700;margin-bottom:3px;">Address</span>
+                  <span id="reviewAddress" style="color:var(--accent);font-size:0.95rem;">—</span></div>
+                <div><span style="display:block;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.8px;color:var(--text-muted);font-weight:700;margin-bottom:3px;">Mobile</span>
+                  <span id="reviewMobile" style="color:var(--accent);font-size:0.95rem;">—</span></div>
+              </div>
+            </div>
+            <div class="wizard-nav">
+              <button class="btn-back-step" type="button">← Edit</button>
+              <button class="btn-submit btn-final-submit" type="button">✅ Submit Application</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUCCESS STATE -->
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">🎉</div>
+          <h3 class="success-title">Application Submitted!</h3>
+          <p class="success-sub">Your application has been successfully submitted. You will receive an SMS confirmation shortly.</p>
+          <div class="success-id" id="appId">LSA00000000</div>
+          <button class="btn-primary" onclick="location.reload()" type="button"
+            style="display:inline-flex;gap:8px;align-items:center;margin-top:8px;">
+            🔄 Submit Another
+          </button>
+        </div>
+
+      </div><!-- /formContent -->
+    </div><!-- /form-panel -->
+
+    <!-- ── AI ASSIST SIDEBAR ──────────────────────────────────────── -->
+    <div class="assist-sidebar">
+      <div class="assist-card">
+        <div class="assist-card-header">
+          <div class="assist-avatar">🤖</div>
+          <div class="assist-info">
+            <h3>Sahay AI Assistant</h3>
+            <p>Powered by LokSahayAI</p>
+          </div>
+          <div class="assist-online">
+            <div class="online-dot"></div> Live
+          </div>
+        </div>
+        <div class="assist-messages" id="assistMsgs">
+          <div class="msg bot">
+            <div class="msg-avatar">🤖</div>
+            <div class="msg-bubble">
+              Namaste! 🙏 I'm <strong>Sahay</strong> — your AI form assistant.
+              How can I help you complete this application today?
+            </div>
+          </div>
+          <div class="msg bot">
+            <div class="msg-avatar">🤖</div>
+            <div class="msg-bubble">
+              💡 <strong>Tip:</strong> Upload your Aadhaar card and I'll auto-fill all your details in seconds!
+            </div>
+          </div>
+        </div>
+        <div class="assist-input-row">
+          <input class="assist-input" type="text" id="assistInput"
+            placeholder="Ask me anything about the form…" />
+          <button class="assist-send" id="assistSend" type="button">➤</button>
+        </div>
+        <div class="assist-quick-tips">
+          <div class="tips-title">Quick Help</div>
+          <div class="tips-chips">
+            <button class="tip-chip" type="button">📝 How to fill Name?</button>
+            <button class="tip-chip" type="button">📅 DOB format?</button>
+            <button class="tip-chip" type="button">📄 Which documents?</button>
+            <button class="tip-chip" type="button">🎙️ Use voice input</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /demo-inner -->
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     FOOTER
+     ════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <span>🏛️</span><span class="gradient-text">LokSahayAI</span>
+        </div>
+        <p>An adaptive AI-powered government service platform built to make public services accessible to every citizen of India — regardless of literacy or technical ability.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Aadhaar Services</a></li>
+          <li><a href="#">PAN Card</a></li>
+          <li><a href="#">Income Certificate</a></li>
+          <li><a href="#">Caste Certificate</a></li>
+          <li><a href="#">Driving Licence</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#demo">Apply Now</a></li>
+          <li><a href="/dashboard">Dashboard</a></li>
+          <li><a href="#">API Docs</a></li>
+          <li><a href="#">Accessibility</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Toll Free: 1800-XXX-XXXX</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 LokSahayAI — Government Digital Services Initiative</p>
+      <p style="color:var(--text-dim);font-size:0.78rem;">Built with ❤️ for every Indian citizen</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Assist -->
+<div class="floating-assist">
+  <div class="float-chat" id="floatChat">
+    <div class="float-chat-header">
+      <span>🤖</span>
+      <h4>Sahay Assist</h4>
+      <button class="float-close" id="floatClose" type="button">✕</button>
+    </div>
+    <div class="float-messages" id="floatMsgs"></div>
+    <div class="float-input-row">
+      <input class="float-input" type="text" id="floatInput" placeholder="Type a question…" />
+      <button class="float-send" id="floatSend" type="button">➤</button>
+    </div>
+  </div>
+  <button class="float-btn" id="floatBtn" type="button">
+    <span>🤖</span> Sahay Assist
+    <div class="float-pulse"></div>
+  </button>
+</div>
+
+<!-- Language Modal -->
+<div class="lang-modal-overlay" id="langModal">
+  <div class="lang-modal">
+    <div class="lang-modal-icon">🌐</div>
+    <h3>Hindi Detected!</h3>
+    <p>हमने हिंदी भाषा का पता लगाया है।<br/><strong>We detected Hindi input.</strong><br/>Would you like to switch the interface language to Hindi?</p>
+    <div class="lang-modal-btns">
+      <button class="btn-lang-yes" id="langYes" type="button">✅ हाँ, switch करें</button>
+      <button class="btn-lang-no" id="langNo" type="button">Continue in English</button>
+    </div>
+  </div>
+</div>
+
+<!-- Keyboard shortcut hint -->
+<div class="kbd-hint" id="kbdHint">
+  Press <kbd>Alt</kbd>+<kbd>A</kbd> to trigger Assist Mode
+</div>
+
+<script src="/static/js/main.js"></script>
+</body>
+</html>
