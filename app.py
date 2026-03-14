@@ -88,6 +88,11 @@ def analytics():
     })
 
 
-if __name__ == '__main__':
-    # threaded=True handles multiple quick demo requests without stalling
-    app.run(debug=True, port=5000, threaded=True)
+import os
+
+if __name__ == "__main__":
+    # Render provides PORT via environment variable
+    port = int(os.environ.get("PORT", 10000))
+    
+    # 0.0.0.0 allows external access (required for hosting)
+    app.run(host="0.0.0.0", port=port, threaded=True)
